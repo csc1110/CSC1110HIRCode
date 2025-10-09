@@ -1,7 +1,7 @@
 /*
  * Course: CSC-1120
- * Assignment name
- * File name
+ * High Impact Review
+ * Casting
  * Name: Sean Jones
  * Last Updated:
  */
